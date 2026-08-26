@@ -2,7 +2,7 @@ window.PORTFOLIO_CONTENT = {
   name: "Kevin Lawrenze Lapuz",
   title: "Full Stack Developer",
   tagline:
-    "Full stack developer at Ellington Marketing building fast Astro and WordPress sites — with SEO, end-to-end website development, and deployment on Cloudflare and ServerAvatar. Available for a Software/Web Development OJT — January–May 2027.",
+    "Full stack developer building WordPress, WooCommerce, and Next.js systems for clients in the UK, US, and Philippines — from custom PHP themes and licensing platforms to Postgres and Supabase rebuilds. Available for freelance and contract work.",
   typedRoles: [
     "Astro and WordPress Development",
     "SEO and Performance",
@@ -12,9 +12,9 @@ window.PORTFOLIO_CONTENT = {
     "API Integrations"
   ],
   location: "Philippines",
-  focus: "Building and deploying fast Astro and WordPress sites at Ellington Marketing — covering SEO, full website development, and deployment on Cloudflare and ServerAvatar.",
-  availabilityPill: "Part-time / Freelance",
-  availabilityNote: "Currently open to part-time freelance web development work for individuals and business clients.",
+  focus: "Leading the Core Marine WordPress/WooCommerce rebuild and architecting the Your City Insurance move from WordPress to Next.js on Postgres and Supabase.",
+  availabilityPill: "Freelance / Contract",
+  availabilityNote: "Available for freelance and contract web development work, from single builds to ongoing client systems.",
   email: "kevuchiha23@gmail.com",
   profileImage: "assets/img/profile-placeholder.png",
   links: {
@@ -24,15 +24,22 @@ window.PORTFOLIO_CONTENT = {
     cv: "assets/docs/Lapuz_Kevin_CV_2026.pdf"
   },
   about: [
-    "I am a BS Information Technology student and web developer with around 2 years of experience building client websites, API-connected workflows, and business-focused web tools. I work across frontend and backend tasks, with a focus on shipping practical solutions that are usable and reliable.",
+    "I am a web developer who has been building client websites, API-connected workflows, and business-focused web tools since 2021. I work across frontend and backend tasks, with a focus on shipping practical solutions that are usable and reliable.",
     "Most of my work is in WordPress/PHP and Java-based systems. I enjoy building workflow features such as logging, billing, reporting, and lead-generation flows, and I pay close attention to UI quality so the product is both functional and easy to use.",
-    "Right now, I am focused on part-time freelance work for individuals and businesses while continuing to grow as a full stack developer through real projects, stronger backend systems, and client-facing delivery."
+    "Right now I am leading client rebuilds for UK and US businesses — a two-store WooCommerce marketplace for Core Marine and a WordPress-to-Next.js migration for Your City Insurance."
   ],
   skills: [
     "Astro",
     "Java",
     "Spring Boot",
     "PHP",
+    "Python",
+    "TypeScript",
+    "Next.js",
+    "Supabase",
+    "Vercel",
+    "GA4",
+    "Meta Pixel",
     "WordPress",
     "WooCommerce",
     "JavaScript",
@@ -59,7 +66,7 @@ window.PORTFOLIO_CONTENT = {
   skillGroups: [
     {
       label: "Languages & Core",
-      items: ["Java", "JavaScript", "PHP", "HTML", "CSS", "SQL", "Bootstrap", "React", "Node", "Next"]
+      items: ["Java", "JavaScript", "TypeScript", "PHP", "Python", "HTML", "CSS", "SQL", "Bootstrap", "React", "Node", "Next"]
     },
     {
       label: "Frameworks & Backend",
@@ -67,7 +74,7 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       label: "Workflow, Integrations & Delivery",
-      items: ["SEO", "Cloudflare", "ServerAvatar", "RBAC", "Reporting", "API Integrations", "Aryeo API", "Square", "Git", "GitHub", "AWS", "Figma"]
+      items: ["SEO", "GA4", "Meta Pixel", "Cloudflare", "ServerAvatar", "Vercel", "RBAC", "Reporting", "API Integrations", "Aryeo API", "Square", "Git", "GitHub", "AWS", "Figma"]
     }
   ],
   projects: [
@@ -79,9 +86,9 @@ window.PORTFOLIO_CONTENT = {
       repoUrl: "",
       liveUrl: "",
       image: "assets/img/capstone.png",
-      status: "In Progress",
+      status: "Finished / Defended",
       highlights: [
-        "Built as the BSIT graduation capstone — a full-stack appointment record system the clinic uses to track scheduling, patient history, and follow-up workflows.",
+        "A full-stack appointment record system the clinic uses to track scheduling, patient history, and follow-up workflows.",
         "Architected a React frontend with a Java Spring Boot backend on PostgreSQL, deployed end-to-end on AWS for production use.",
         "Integrated the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
       ]
@@ -257,32 +264,77 @@ window.PORTFOLIO_CONTENT = {
   ],
   experience: [
     {
-      company: "Ellington Marketing",
-      role: "Full Stack Developer",
+      company: "Core Marine",
+      role: "Full-Stack Developer (Rebuild Lead) - Remote (UK)",
+      period: "2026 - Present",
+      highlights: [
+        "Leading a full WordPress/WooCommerce rebuild of coremarine.co.uk, the sister site to CM Integrations.",
+        "Shipping a two-store marketplace, an owner/engineer service portal, and online booking.",
+        "Migrating the site off Elementor onto a custom PHP theme."
+      ]
+    },
+    {
+      company: "CM Integrations",
+      role: "WordPress Developer - Remote (UK)",
       period: "May 2026 - Present",
       highlights: [
-        "Build and maintain client websites with Astro and WordPress, handling both frontend and backend across the full stack.",
-        "Own end-to-end website development including on-page SEO and metadata to improve search visibility and performance.",
-        "Handle deployment and server operations using Cloudflare and ServerAvatar for fast, reliable hosting and delivery."
+        "Designed and shipped a custom WooCommerce software-licensing platform with a licence fulfilment engine and serial-number system.",
+        "Built a reseller role with per-reseller pricing, an admin dashboard, and transactional email.",
+        "Deployed to production via git/SSH across 7 tagged releases."
+      ]
+    },
+    {
+      company: "Your City Insurance",
+      role: "Full-Stack Developer (Contract) - Remote (US)",
+      period: "2026 - Present",
+      highlights: [
+        "Architecting a Postgres/Supabase schema and Storyblok CMS migration for a WordPress-to-Next.js rebuild.",
+        "Building bilingual (EN/ES) routing, a lead-capture pipeline, and A/B test scaffolding."
+      ]
+    },
+    {
+      company: "Crewtrips",
+      role: "WordPress Developer - Remote (UK)",
+      period: "2026 - Present",
+      highlights: [
+        "Built a custom PHP theme and booking-info site for a boat-charter startup.",
+        "Implemented custom post types, an editable page-meta framework, and a REST-based forms backend."
       ]
     },
     {
       company: "Delloro Saulog Law Offices",
-      role: "IT Intern",
-      period: "2025 - Present",
+      role: "IT Consultant - Pasig, Philippines",
+      period: "June 2025 - Present",
       highlights: [
-        "Maintained website content and assisted with internal IT systems and workflow tools.",
-        "Supported hardware checks and day-to-day technical operations.",
-        "Contributed to business process improvements through web and system support."
+        "Engineered a web-based billing and activity monitoring system, automating financial tracking and administrative workflows for the firm.",
+        "Rebuilt and maintain the firm's website (~2,000 views/day), supporting steady retainer-client conversions."
+      ]
+    },
+    {
+      company: "Showcase Listings Media",
+      role: "Web Developer - Remote",
+      period: "February - April 2026 (ongoing retainer)",
+      highlights: [
+        "Built a real estate media showcase platform end to end, covering photo/video delivery with subscription workflows.",
+        "Scaled the site to 3,000-4,000 daily views generating 10-12 client inquiries per day."
+      ]
+    },
+    {
+      company: "Ellington Marketing",
+      role: "Web Developer - Remote",
+      period: "May - June 2026",
+      highlights: [
+        "Maintained, fixed, and deployed client websites inside an agency ticketing workflow.",
+        "Handled deploys via ServerAvatar and GitHub, with DNS management on Cloudflare."
       ]
     },
     {
       company: "Freelance Web Developer",
-      role: "Independent Client Projects",
+      role: "Independent Client Projects - Remote",
       period: "2021 - Present",
       highlights: [
-        "Built and maintained WordPress websites with custom functionality for business and professional clients.",
-        "Delivered client-focused web solutions that support marketing, lead generation, and workflow needs.",
+        "Developed and deployed 10+ WordPress and custom websites for business and professional clients.",
+        "Manage the full project lifecycle from Figma prototyping through to deployment.",
         "Handled both UI implementation and backend/business logic for real project delivery."
       ]
     }
