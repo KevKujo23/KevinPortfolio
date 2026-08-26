@@ -20,7 +20,7 @@ window.PORTFOLIO_CONTENT = {
   links: {
     github: "https://github.com/KevKujo23",
     linkedin: "https://www.linkedin.com/in/kevinlapuz/",
-    resume: "assets/docs/Lapuz_Kevin_Resume_2026.pdf",
+    resume: "assets/docs/Lapuz_Kevin_Resume_2026_Client.pdf",
     cv: "assets/docs/Lapuz_Kevin_CV_2026.pdf"
   },
   about: [
