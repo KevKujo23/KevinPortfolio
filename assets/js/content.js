@@ -226,7 +226,7 @@ window.PORTFOLIO_CONTENT = {
       tech: ["Next.js 16", "TypeScript", "Vercel"],
       repoUrl: "",
       liveUrl: "https://esystems-site.vercel.app",
-      image: "",
+      image: "assets/img/ecovia.png",
       status: "Feature-Complete MVP / In Progress",
       highlights: [
         "Delivered through CM Integrations, serving as Product Owner and Technical Director on the 2026 rebuild and rebrand, owning both the product direction and the technical architecture.",
@@ -255,7 +255,7 @@ window.PORTFOLIO_CONTENT = {
       tech: ["React", "TypeScript", "Vite", "Tailwind CSS v4", "shadcn/ui", "Framer Motion", "Recharts", "Vercel"],
       repoUrl: "https://github.com/KevKujo23/seas-finals",
       liveUrl: "https://seas-finals.vercel.app",
-      image: "",
+      image: "assets/img/sdg-asean.png",
       status: "Completed / Academic Project",
       highlights: [
         "Five market profile pages covering Bangkerohan (Davao), Magra Commercial Center (Cavite), Subic Public Market (Zambales), Tagaytay City Market, and Farmers Market Cubao (QC). Each has a field-documentation writeup, photo gallery, and SDG 12 breakdown rated HIGH/MEDIUM/LOW",
