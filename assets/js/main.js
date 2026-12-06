@@ -100,7 +100,8 @@
       }
     });
     var clientCount = Object.keys(clientCompanies).length;
-    setText("stat-clients", clientCount ? clientCount + "+" : "—");
+    setText("stat-clients", clientCount ? clientCount + "+" : "-");
+    if (clientCount) setText("hero-client-badge", clientCount + " clients across UK, US, PH");
 
     var stackStrip = byId("stack-strip");
     if (stackStrip && Array.isArray(data.skills)) {
@@ -152,7 +153,7 @@
     },
     "Workflow, Integrations & Delivery": {
       icon: "settings",
-      description: "Everything around the code — deployment, tracking, third-party APIs, and client handoff."
+      description: "Everything around the code: deployment, tracking, third-party APIs, and client handoff."
     }
   };
 
