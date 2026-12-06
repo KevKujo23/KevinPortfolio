@@ -20,7 +20,7 @@ window.PORTFOLIO_CONTENT = {
   links: {
     github: "https://github.com/KevKujo23",
     linkedin: "https://www.linkedin.com/in/kevinlapuz/",
-    resume: "assets/docs/Lapuz_Kevin_Resume_2026_Client.pdf",
+    resume: "assets/docs/Lapuz_Kevin_Resume_2026.pdf",
     cv: "assets/docs/Lapuz_Kevin_CV_2026.pdf"
   },
   about: [
@@ -132,16 +132,16 @@ window.PORTFOLIO_CONTENT = {
     {
       name: "Philippine Gammaknife Appointment Record System",
       summary:
-        "Capstone web application, currently in development, for a Philippine medical clinic to manage patient appointment records and communications. A React and Java Spring Boot system on AWS, giving clinic staff a system of record and patients a portal for scheduling and follow-up.",
+        "Defended capstone web application for a Philippine medical clinic to manage patient appointment records and communications. A React and Java Spring Boot system on AWS, giving clinic staff a system of record and patients a portal for scheduling and follow-up.",
       tech: ["React", "Java", "Spring Boot", "PostgreSQL", "AWS", "Facebook API", "POP3", "REST APIs"],
       repoUrl: "",
       liveUrl: "",
       image: "assets/img/capstone.png",
-      status: "In Progress / Capstone",
+      status: "Finished / Defended",
       highlights: [
         "A full-stack appointment record system for tracking scheduling, patient history, and follow-up workflows.",
-        "Architecting a React frontend with a Java Spring Boot backend on PostgreSQL, deployed on AWS.",
-        "Integrating the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
+        "Architected a React frontend with a Java Spring Boot backend on PostgreSQL, deployed on AWS.",
+        "Integrated the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
       ]
     },
     {

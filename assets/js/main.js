@@ -396,6 +396,28 @@
     });
   }
 
+  // ---- hero: rotate through featured project screenshots ----
+  function wireHeroRotator() {
+    var img = byId("hero-shot");
+    var label = byId("hero-shot-label");
+    var slides = (data.projects || []).filter(function (p) { return p.featured && p.image; });
+    if (!img || !slides.length) return;
+    var i = 0;
+    function show(p) {
+      img.src = p.image;
+      img.alt = "Screenshot of " + p.name;
+      if (label) label.textContent = p.name;
+    }
+    show(slides[0]);
+    if (slides.length < 2 || prefersReducedMotion()) return;
+    slides.forEach(function (p) { new Image().src = p.image; });
+    setInterval(function () {
+      i = (i + 1) % slides.length;
+      img.style.opacity = "0";
+      setTimeout(function () { show(slides[i]); img.style.opacity = "1"; }, 500);
+    }, 4500);
+  }
+
   // ---- interactions: project tilt ----
   function wireProjectTilt() {
     if (prefersReducedMotion()) return;
@@ -460,6 +482,7 @@
     wireImpressedPrompt();
     wireMobileMenu();
     wireHeroParallax();
+    wireHeroRotator();
     wireProjectTilt();
     wireScrollReveals();
   });
