@@ -27,11 +27,12 @@ https://kevkujo23.github.io/KevinPortfolio/ (project site, root of `main`).
 - Audience is both internship recruiters and freelance clients. Keep framing neutral; don't lead with student status.
 - Core Marine, Crewtrips and Ecovia are CM Integrations work. List one client (CM Integrations), not four.
 - Never list the Next.js billboard-to-landing lead funnel; it did not ship.
-- The PGKC / Philippine Gammaknife capstone is in progress, not defended.
+- The PGKC / Philippine Gammaknife capstone is defended (confirmed 2026-12-06). Don't claim the clinic runs it in production.
 - Showcase Listings Media ended July 2026.
 - No em dashes. Never mention Lovable or Bolt. Avoid: passionate, highly motivated, leverage, comprehensive,
   innovative, dynamic, eager to learn.
-- Ask Kevin before changing which resume PDF the Resume link points at.
+- The Resume link points at `Lapuz_Kevin_Resume_2026.pdf`, the internship resume (same file as Drive's
+  `Lapuz_Kevin_Resume_2026_1.pdf`). Ask Kevin before changing it.
 
 ## Preview
 
