@@ -6,8 +6,12 @@ https://kevkujo23.github.io/KevinPortfolio/ (project site, root of `main`).
 ## Stack
 
 - Static site, no build step: `index.html`, `assets/css/styles.css`, `assets/js/main.js`.
-- Tailwind is loaded from the Play CDN (`cdn.tailwindcss.com`) and GSAP + ScrollTrigger from cdnjs.
-- Fonts: Inter and Inter Tight from Google Fonts. GA4 tag `G-PL6JSTNHT9` is in `<head>`.
+- Tailwind v3 is precompiled to `assets/css/tailwind.css` (no Play CDN). After adding or changing utility classes in
+  `index.html` or `assets/js/*.js`, rebuild and commit it:
+  `npx tailwindcss@3 -c tailwind.config.js -o assets/css/tailwind.css --minify`
+- GSAP + ScrollTrigger from cdnjs. Fonts: Geist and Geist Mono from Google Fonts. GA4 tag `G-PL6JSTNHT9` is in `<head>`.
+- Projects with `featured: true` in content.js render full-width with the screenshot beside the text. Projects with no
+  `image` render as text-only cards. Never use a screenshot of a different site as a placeholder.
 
 ## Where things live
 

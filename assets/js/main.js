@@ -169,7 +169,7 @@
         '<div data-fade class="grid md:grid-cols-12 gap-4 py-7">' +
           '<div class="md:col-span-4 flex items-center gap-3">' +
             iconSvg(meta.icon, { width: 20, color: "#2B50F6" }) +
-            '<h3 class="text-lg tracking-tight font-medium" style="font-family:\'Inter Tight\',sans-serif;">' + escapeHtml(group.label) + "</h3>" +
+            '<h3 class="text-lg tracking-tight font-medium" style="font-family:\'Geist\',sans-serif;">' + escapeHtml(group.label) + "</h3>" +
           "</div>" +
           '<p class="md:col-span-4 text-sm leading-relaxed text-[#63636B]">' + escapeHtml(meta.description) + "</p>" +
           '<div class="md:col-span-4 flex flex-wrap gap-2">' + pills + "</div>" +
@@ -201,18 +201,17 @@
         );
       }).join("");
 
+      var featured = !!project.featured;
+      var statusPill = '<span class="rounded-full bg-white/90 px-3 py-1 text-xs tracking-tight text-[#3C3C43]">' + escapeHtml(project.status || "") + "</span>";
+      // Featured cards span both columns and put the screenshot beside the text; cards without a screenshot render text-only.
       var imageBlock = project.image
         ? (
-          '<div class="relative overflow-hidden">' +
-            '<img src="' + escapeHtml(project.image) + '" alt="Screenshot of ' + escapeHtml(project.name) + '" class="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" loading="lazy">' +
-            '<span class="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs tracking-tight text-[#3C3C43]">' + escapeHtml(project.status || "") + "</span>" +
+          '<div class="relative overflow-hidden' + (featured ? " md:col-span-3" + (index % 2 ? " md:order-2" : "") : "") + '">' +
+            '<img src="' + escapeHtml(project.image) + '" alt="Screenshot of ' + escapeHtml(project.name) + '" class="aspect-[16/10] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]' + (featured ? " md:aspect-auto md:h-full" : "") + '" loading="lazy">' +
+            '<span class="absolute left-4 top-4">' + statusPill + "</span>" +
           "</div>"
         )
-        : (
-          '<div class="relative aspect-[16/10] w-full flex items-center justify-center" style="background:linear-gradient(150deg,rgba(43,80,246,.18),rgba(11,11,12,.06));">' +
-            '<span class="rounded-full bg-white/90 px-3 py-1 text-xs tracking-tight text-[#3C3C43]">' + escapeHtml(project.status || "") + "</span>" +
-          "</div>"
-        );
+        : "";
 
       var links = "";
       if (isNonEmptyString(project.liveUrl)) {
@@ -223,11 +222,13 @@
       }
 
       return (
-        '<article data-tilt data-project-index="' + index + '" class="group rounded-[28px]" style="background:linear-gradient(150deg,rgba(43,80,246,.28),rgba(255,255,255,.15) 45%,rgba(11,11,12,.09));padding:1px;transform-style:preserve-3d;">' +
-          '<div class="h-full overflow-hidden rounded-[27px]" style="background:rgba(255,255,255,.85);backdrop-filter:blur(14px);">' +
+        '<article data-tilt data-project-index="' + index + '" class="group rounded-[28px]' + (featured ? " md:col-span-2" : "") + '" style="background:linear-gradient(150deg,rgba(43,80,246,.12),rgba(255,255,255,.15) 45%,rgba(11,11,12,.09));padding:1px;transform-style:preserve-3d;">' +
+          '<div class="h-full overflow-hidden rounded-[27px]' + (featured && project.image ? " md:grid md:grid-cols-5" : "") + '" style="background:rgba(255,255,255,.85);backdrop-filter:blur(14px);">' +
             imageBlock +
-            '<div class="p-6">' +
-              '<h3 class="text-xl tracking-tight font-medium" style="font-family:\'Inter Tight\',sans-serif;">' + escapeHtml(project.name) + "</h3>" +
+            '<div class="p-6' + (featured ? " md:col-span-2 md:p-8 md:self-center" : "") + '">' +
+              (project.image ? "" : '<div class="mb-4">' + statusPill + "</div>") +
+              (featured ? '<p class="mb-2 text-[0.7rem] uppercase tracking-[.14em] text-[#8A8A92]" style="font-family:\'Geist Mono\',monospace;">Featured</p>' : "") +
+              '<h3 class="text-xl tracking-tight font-medium" style="font-family:\'Geist\',sans-serif;">' + escapeHtml(project.name) + "</h3>" +
               '<p class="mt-2 text-sm leading-relaxed text-[#63636B]">' + escapeHtml(project.summary || "") + "</p>" +
               '<div class="mt-4 flex flex-wrap gap-2">' + tags + "</div>" +
               (links ? '<div class="mt-4 flex items-center gap-4">' + links + "</div>" : "") +
@@ -347,7 +348,7 @@
           '<div class="rounded-[24px]" style="background:linear-gradient(150deg,rgba(43,80,246,.22),rgba(255,255,255,.15) 45%,rgba(11,11,12,.08));padding:1px;">' +
             '<div class="rounded-[23px] p-6" style="background:rgba(255,255,255,.85);backdrop-filter:blur(12px);">' +
               '<div class="flex flex-wrap items-baseline justify-between gap-2">' +
-                '<h3 class="text-lg tracking-tight font-medium" style="font-family:\'Inter Tight\',sans-serif;">' + escapeHtml(exp.role || "") + "</h3>" +
+                '<h3 class="text-lg tracking-tight font-medium" style="font-family:\'Geist\',sans-serif;">' + escapeHtml(exp.role || "") + "</h3>" +
                 '<span class="text-xs uppercase tracking-[.14em] text-[#8A8A92]">' + escapeHtml(exp.period || "") + "</span>" +
               "</div>" +
               '<p class="mt-1 text-sm font-medium text-[#2B50F6]">' + escapeHtml(exp.company || "") + "</p>" +

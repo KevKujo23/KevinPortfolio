@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;450;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PL6JSTNHT9"></script>
 <script>
@@ -18,22 +18,22 @@
   gtag('config', 'G-PL6JSTNHT9');
 </script>
 
-<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="assets/css/tailwind.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body class="antialiased text-[#0B0B0C] selection:bg-[#2B50F6] selection:text-white" style="font-family:'Inter',system-ui,sans-serif;background-color:#FAFAF8;">
+<body class="antialiased text-[#0B0B0C] selection:bg-[#2B50F6] selection:text-white" style="font-family:'Geist',system-ui,sans-serif;background-color:#FAFAF8;">
 
 <a href="#work" class="sr-only focus:not-sr-only focus:fixed focus:z-[100] focus:top-4 focus:left-4 focus:rounded-full focus:bg-[#0B0B0C] focus:px-5 focus:py-2 focus:text-sm focus:text-white">Skip to work</a>
 
 <header class="fixed top-0 inset-x-0 z-50">
   <div class="mx-auto max-w-[1200px] px-5 sm:px-8">
-    <nav class="mt-4 rounded-2xl" style="background:linear-gradient(135deg,rgba(43,80,246,.28),rgba(11,11,12,.08) 45%,rgba(255,255,255,0));padding:1px;">
+    <nav class="mt-4 rounded-2xl" style="background:linear-gradient(135deg,rgba(11,11,12,.10),rgba(11,11,12,.05) 45%,rgba(255,255,255,0));padding:1px;">
       <div class="flex items-center justify-between rounded-[15px] px-4 sm:px-5 py-3" style="background:rgba(250,250,248,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);">
         <a href="#top" class="flex items-center gap-2.5 group">
-          <span class="grid h-7 w-7 place-items-center rounded-lg text-white text-xs font-semibold" style="font-family:'Inter Tight',sans-serif;background:linear-gradient(140deg,#2B50F6,#0B1B6B);box-shadow:0 6px 18px -6px rgba(43,80,246,.7);">KL</span>
-          <span class="text-sm font-medium tracking-tight" style="font-family:'Inter Tight',sans-serif;">Kevin Lapuz</span>
+          <span class="grid h-7 w-7 place-items-center rounded-lg text-white text-xs font-semibold" style="font-family:'Geist',sans-serif;background:#0B0B0C;">KL</span>
+          <span class="text-sm font-medium tracking-tight" style="font-family:'Geist',sans-serif;">Kevin Lapuz</span>
         </a>
         <div class="hidden md:flex items-center gap-7 text-sm text-[#5C5C63]">
           <a href="#about" class="hover:text-[#0B0B0C] transition-colors">About</a>
@@ -87,7 +87,7 @@
           </span>
         </div>
 
-        <h1 data-split class="mt-7 text-4xl sm:text-6xl lg:text-[4.1rem] leading-[1.02] tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">
+        <h1 data-split class="mt-7 text-4xl sm:text-6xl lg:text-[4.1rem] leading-[1.02] tracking-tight font-semibold" style="font-family:'Geist',sans-serif;">
           I build the systems <span style="color:#2B50F6">behind</span> the interface.
         </h1>
 
@@ -107,15 +107,15 @@
         <dl data-fade class="mt-12 grid grid-cols-3 gap-6 max-w-md border-t border-[#0B0B0C]/8 pt-7">
           <div>
             <dt class="text-[0.7rem] uppercase tracking-[.14em] text-[#8A8A92]">Projects</dt>
-            <dd id="stat-projects" class="mt-1 text-2xl tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">-</dd>
+            <dd id="stat-projects" class="mt-1 text-2xl tracking-tight font-semibold" style="font-family:'Geist Mono',monospace;">-</dd>
           </div>
           <div>
             <dt class="text-[0.7rem] uppercase tracking-[.14em] text-[#8A8A92]">Clients</dt>
-            <dd id="stat-clients" class="mt-1 text-2xl tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">-</dd>
+            <dd id="stat-clients" class="mt-1 text-2xl tracking-tight font-semibold" style="font-family:'Geist Mono',monospace;">-</dd>
           </div>
           <div>
             <dt class="text-[0.7rem] uppercase tracking-[.14em] text-[#8A8A92]">Building since</dt>
-            <dd id="stat-since" class="mt-1 text-2xl tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">-</dd>
+            <dd id="stat-since" class="mt-1 text-2xl tracking-tight font-semibold" style="font-family:'Geist Mono',monospace;">-</dd>
           </div>
         </dl>
       </div>
@@ -123,42 +123,14 @@
       <!-- 3D NODE OBJECT -->
       <div class="lg:col-span-6">
         <div id="heroStage" class="relative mx-auto aspect-square w-full max-w-[520px]" style="perspective:1200px;">
-          <div aria-hidden="true" class="absolute inset-6 rounded-full blur-3xl" style="background:radial-gradient(circle at 35% 30%, rgba(43,80,246,.35), rgba(43,80,246,0) 60%), radial-gradient(circle at 70% 75%, rgba(120,180,255,.35), rgba(120,180,255,0) 62%), radial-gradient(circle at 60% 20%, rgba(255,170,120,.22), rgba(255,170,120,0) 60%);"></div>
+          <div aria-hidden="true" class="absolute inset-6 rounded-full blur-3xl" style="background:radial-gradient(circle at 35% 30%, rgba(43,80,246,.14), rgba(43,80,246,0) 60%), radial-gradient(circle at 70% 75%, rgba(120,180,255,.14), rgba(120,180,255,0) 62%), radial-gradient(circle at 60% 20%, rgba(255,170,120,.22), rgba(255,170,120,0) 60%);"></div>
 
           <div id="heroObject" class="absolute inset-0" style="transform-style:preserve-3d;will-change:transform;">
-            <div class="absolute inset-[14%] rounded-[38px]" style="transform:translateZ(-70px) rotateX(6deg);background:linear-gradient(150deg,rgba(255,255,255,.55),rgba(255,255,255,.15));border:1px solid rgba(255,255,255,.6);box-shadow:0 40px 90px -40px rgba(43,80,246,.45);backdrop-filter:blur(6px);"></div>
+            <div class="absolute inset-[14%] rounded-[38px]" style="transform:translateZ(-70px) rotateX(6deg);background:linear-gradient(150deg,rgba(255,255,255,.55),rgba(255,255,255,.15));border:1px solid rgba(255,255,255,.6);box-shadow:0 40px 90px -40px rgba(11,11,12,.18);backdrop-filter:blur(6px);"></div>
 
-            <div class="absolute inset-[9%] rounded-[40px]" style="transform:translateZ(20px);background:linear-gradient(150deg,rgba(43,80,246,.45),rgba(255,255,255,.25) 42%,rgba(11,11,12,.10));padding:1px;box-shadow:0 60px 120px -50px rgba(20,40,120,.55);">
+            <div class="absolute inset-[9%] rounded-[40px]" style="transform:translateZ(20px);background:linear-gradient(150deg,rgba(11,11,12,.14),rgba(255,255,255,.25) 42%,rgba(11,11,12,.10));padding:1px;box-shadow:0 60px 120px -50px rgba(11,11,12,.30);">
               <div class="relative h-full w-full overflow-hidden rounded-[39px]" style="background:linear-gradient(160deg,rgba(255,255,255,.78),rgba(244,246,255,.55) 45%,rgba(255,255,255,.42));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);">
-                <div class="absolute -top-10 -left-8 h-40 w-56 rotate-12 rounded-full blur-2xl" style="background:linear-gradient(90deg,rgba(255,255,255,.9),rgba(255,255,255,0));"></div>
-                <svg viewBox="0 0 400 400" class="absolute inset-0 h-full w-full" role="img" aria-label="Abstract diagram of connected system nodes">
-                  <defs>
-                    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#2B50F6" stop-opacity=".85"></stop>
-                      <stop offset="100%" stop-color="#0B0B0C" stop-opacity=".28"></stop>
-                    </linearGradient>
-                    <radialGradient id="nodeFill" cx="35%" cy="30%">
-                      <stop offset="0%" stop-color="#ffffff"></stop>
-                      <stop offset="100%" stop-color="#C8D4FF"></stop>
-                    </radialGradient>
-                  </defs>
-                  <g stroke="url(#edge)" stroke-width="1.2" fill="none" stroke-linecap="round">
-                    <path d="M200 60 L310 130 L310 262 L200 336 L90 262 L90 130 Z"></path>
-                    <path d="M200 60 L200 198 L310 262 M200 198 L90 262 M200 198 L310 130 M200 198 L90 130 M200 198 L200 336"></path>
-                    <path d="M90 130 L310 262 M310 130 L90 262" stroke-opacity=".35" stroke-dasharray="4 6"></path>
-                  </g>
-                  <g fill="url(#nodeFill)" stroke="#2B50F6" stroke-width="1.2">
-                    <circle cx="200" cy="60" r="9"></circle>
-                    <circle cx="310" cy="130" r="7"></circle>
-                    <circle cx="310" cy="262" r="7"></circle>
-                    <circle cx="200" cy="336" r="9"></circle>
-                    <circle cx="90" cy="262" r="7"></circle>
-                    <circle cx="90" cy="130" r="7"></circle>
-                  </g>
-                  <circle cx="200" cy="198" r="15" fill="#2B50F6" opacity=".92"></circle>
-                  <circle cx="200" cy="198" r="26" fill="none" stroke="#2B50F6" stroke-opacity=".35" stroke-width="1.2"></circle>
-                  <circle id="pulseRing" cx="200" cy="198" r="26" fill="none" stroke="#2B50F6" stroke-opacity=".5" stroke-width="1.2"></circle>
-                </svg>
+                <img src="assets/img/DelloroActivity.png" alt="Command Center dashboard of the law office billing and activity system" class="absolute inset-0 h-full w-full object-cover object-left-top">
               </div>
             </div>
 
@@ -198,7 +170,7 @@
 
     <div class="mt-10 grid lg:grid-cols-12 gap-12">
       <div class="lg:col-span-7">
-        <h2 data-split class="text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">
+        <h2 data-split class="text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Geist',sans-serif;">
           A developer who treats the backend as part of the design.
         </h2>
         <div id="about-paragraphs" data-fade class="mt-7 space-y-5 text-base leading-relaxed text-[#54545C] max-w-2xl"></div>
@@ -254,7 +226,7 @@
       <span class="text-xs tracking-[.2em] text-[#B4B4BC]">02</span>
       <span class="text-xs uppercase tracking-[.2em] text-[#8A8A92]">Skills</span>
     </div>
-    <h2 data-split class="mt-8 max-w-2xl text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">
+    <h2 data-split class="mt-8 max-w-2xl text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Geist',sans-serif;">
       The stack I reach for, and what I actually do with it.
     </h2>
 
@@ -270,13 +242,13 @@
       <span class="text-xs uppercase tracking-[.2em] text-[#8A8A92]">Work</span>
     </div>
     <div class="mt-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-      <h2 data-split class="max-w-xl text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">
+      <h2 data-split class="max-w-xl text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Geist',sans-serif;">
         Selected builds, with the reasoning left in.
       </h2>
       <p data-fade class="text-sm text-[#8A8A92] max-w-xs">Open a case to see the architecture notes, not just the screenshot.</p>
     </div>
 
-    <div id="projects-grid" class="mt-12 grid md:grid-cols-2 gap-6"></div>
+    <div id="projects-grid" class="mt-12 grid md:grid-cols-2 gap-6 items-start"></div>
 
     <div id="impressed-prompt" class="hidden mt-8 rounded-[24px]" style="background:linear-gradient(150deg,rgba(43,80,246,.35),rgba(255,255,255,.2) 45%,rgba(11,11,12,.10));padding:1px;box-shadow:0 40px 80px -45px rgba(20,40,120,.5);" role="status" aria-live="polite">
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-[23px] px-6 py-5" style="background:rgba(255,255,255,.9);backdrop-filter:blur(16px);">
@@ -307,7 +279,7 @@
       <span class="text-xs tracking-[.2em] text-[#B4B4BC]">04</span>
       <span class="text-xs uppercase tracking-[.2em] text-[#8A8A92]">Experience</span>
     </div>
-    <h2 data-split class="mt-8 max-w-2xl text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">
+    <h2 data-split class="mt-8 max-w-2xl text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Geist',sans-serif;">
       Where I've been building, and what I owned.
     </h2>
 
@@ -327,7 +299,7 @@
       <div class="rounded-[31px] px-6 py-10 sm:px-12 sm:py-14" style="background:rgba(255,255,255,.85);backdrop-filter:blur(16px);">
         <div class="grid lg:grid-cols-12 gap-10 items-start">
           <div class="lg:col-span-7">
-            <h2 data-split class="text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Inter Tight',sans-serif;">
+            <h2 data-split class="text-3xl sm:text-[2.6rem] leading-[1.08] tracking-tight font-semibold" style="font-family:'Geist',sans-serif;">
               Let's build something that has to actually work.
             </h2>
             <p id="contact-availability" data-fade class="mt-5 max-w-lg text-base leading-relaxed text-[#54545C]"></p>
