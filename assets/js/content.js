@@ -196,7 +196,7 @@ window.PORTFOLIO_CONTENT = {
       tech: ["Next.js", "Supabase/Postgres", "Storyblok", "GrowthBook"],
       repoUrl: "",
       liveUrl: "",
-      image: "",
+      image: "assets/img/your-city-insurance.png",
       status: "In Progress / Private",
       highlights: [
         "Working as Full-Stack Developer (Contract) since 2026 on the brokerage's move off WordPress, designing the Postgres/Supabase schema and the Storyblok CMS migration behind the Next.js rebuild.",
