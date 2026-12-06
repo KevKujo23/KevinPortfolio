@@ -80,21 +80,23 @@ window.PORTFOLIO_CONTENT = {
   ],
   projects: [
     {
-      name: "Philippine Gammaknife Appointment Record System",
+      featured: true,
+      name: "CM Integrations Licensing Platform",
       summary:
-        "Capstone web application, currently in development, for a Philippine medical clinic to manage patient appointment records and communications. A React and Java Spring Boot system on AWS, giving clinic staff a system of record and patients a portal for scheduling and follow-up.",
-      tech: ["React", "Java", "Spring Boot", "PostgreSQL", "AWS", "Facebook API", "POP3", "REST APIs"],
+        "Custom WooCommerce software-licensing platform for CM Integrations, a UK software reseller: a licence fulfilment engine with serial numbers, per-reseller pricing, and transactional email.",
+      tech: ["WordPress", "WooCommerce", "PHP", "MySQL", "Custom Plugins"],
       repoUrl: "",
-      liveUrl: "",
-      image: "assets/img/capstone.png",
-      status: "In Progress / Capstone",
+      liveUrl: "https://cmintegrations.co.uk/",
+      image: "assets/img/cmintegrations.png",
+      status: "Live / Ongoing",
       highlights: [
-        "A full-stack appointment record system for tracking scheduling, patient history, and follow-up workflows.",
-        "Architecting a React frontend with a Java Spring Boot backend on PostgreSQL, deployed on AWS.",
-        "Integrating the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
+        "Designed and shipped a licence fulfilment engine and serial-number system as custom WooCommerce plugins.",
+        "Built a reseller role with per-reseller pricing, an admin dashboard, and transactional email.",
+        "Deployed to production via git/SSH across 7 tagged releases."
       ]
     },
     {
+      featured: true,
       name: "Law Office Logging and Billing System",
       summary:
         "Internal web platform for admins, lawyers, and staff at Delloro Saulog Law Offices to log activities, track work and contracts, and manage billing records, built to improve transparency and revenue visibility for the firm.",
@@ -107,6 +109,39 @@ window.PORTFOLIO_CONTENT = {
         "Built the system solo end-to-end: billing, reporting, activity logging, contract tracking, and role-based access control (RBAC).",
         "Designed a React frontend with a Java Spring Boot backend (built with Maven) on top of Supabase, with workflows around accountability for admin, lawyer, and staff operations.",
         "Activity and billing tracking reduced missed billing entries and gave admins clearer visibility into costs and revenue."
+      ]
+    },
+    {
+      featured: true,
+      name: "Core Marine Rebuild (CM Integrations)",
+      summary:
+        "Full rebuild of coremarine.co.uk, a marine services site delivered through CM Integrations: clearing legacy issues and shipping a two-store marketplace, an owner/engineer service portal, and online booking.",
+      tech: ["WordPress", "WooCommerce", "PHP", "ClickUp", "Elementor Migration"],
+      repoUrl: "",
+      liveUrl: "",
+      image: "assets/img/core-marine.png",
+      status: "In Progress / Staging",
+      highlights: [
+        "Cleared legacy issues: dead links, duplicate nav, placeholder copy",
+        "Shipped a two-store marketplace: a resale marketplace (\"Davy Jones Locker\") and a live-stock store (\"Harbour Supply\")",
+        "Built an owner/engineer service portal, online booking, a service-coverage map, and maintenance-plan pages, with a redesigned header/hero",
+        "Migrating the site off Elementor onto a custom PHP WordPress theme for a lighter, more maintainable build",
+        "Currently on staging at devsite.coremarine.co.uk, pending client go-live"
+      ]
+    },
+    {
+      name: "Philippine Gammaknife Appointment Record System",
+      summary:
+        "Capstone web application, currently in development, for a Philippine medical clinic to manage patient appointment records and communications. A React and Java Spring Boot system on AWS, giving clinic staff a system of record and patients a portal for scheduling and follow-up.",
+      tech: ["React", "Java", "Spring Boot", "PostgreSQL", "AWS", "Facebook API", "POP3", "REST APIs"],
+      repoUrl: "",
+      liveUrl: "",
+      image: "assets/img/capstone.png",
+      status: "In Progress / Capstone",
+      highlights: [
+        "A full-stack appointment record system for tracking scheduling, patient history, and follow-up workflows.",
+        "Architecting a React frontend with a Java Spring Boot backend on PostgreSQL, deployed on AWS.",
+        "Integrating the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
       ]
     },
     {
@@ -155,21 +190,6 @@ window.PORTFOLIO_CONTENT = {
       ]
     },
     {
-      name: "CM Integrations Licensing Platform",
-      summary:
-        "Custom WooCommerce software-licensing platform for CM Integrations, a UK software reseller: a licence fulfilment engine with serial numbers, per-reseller pricing, and transactional email.",
-      tech: ["WordPress", "WooCommerce", "PHP", "MySQL", "Custom Plugins"],
-      repoUrl: "",
-      liveUrl: "https://cmintegrations.co.uk/",
-      image: "assets/img/cmintegrations.png",
-      status: "Live / Ongoing",
-      highlights: [
-        "Designed and shipped a licence fulfilment engine and serial-number system as custom WooCommerce plugins.",
-        "Built a reseller role with per-reseller pricing, an admin dashboard, and transactional email.",
-        "Deployed to production via git/SSH across 7 tagged releases."
-      ]
-    },
-    {
       name: "Your City Insurance",
       summary:
         "Architecting a Postgres/Supabase schema and Storyblok CMS migration for a US insurance brokerage's WordPress-to-Next.js rebuild: bilingual (EN/ES) routing, lead-capture pipeline, and GrowthBook A/B test scaffolding.",
@@ -206,7 +226,7 @@ window.PORTFOLIO_CONTENT = {
       tech: ["Next.js 16", "TypeScript", "Vercel"],
       repoUrl: "",
       liveUrl: "https://esystems-site.vercel.app",
-      image: "assets/img/ecovia-placeholder.png",
+      image: "",
       status: "Feature-Complete MVP / In Progress",
       highlights: [
         "Delivered through CM Integrations, serving as Product Owner and Technical Director on the 2026 rebuild and rebrand, owning both the product direction and the technical architecture.",
@@ -243,23 +263,6 @@ window.PORTFOLIO_CONTENT = {
         "Collaborators page profiling the four field researchers who documented Davao, Cavite, Subic, and Tagaytay, with bios and embedded voice intros for three of them",
         "Personally documented the fifth market (Cubao, QC) as the home-market baseline, in addition to building the entire site solo",
         "Originally scaffolded via Figma Make, iterated on with Claude Code; 2-person group project with Roz Moscardon, who led the presentation's intro/framing section"
-      ]
-    },
-    {
-      name: "Core Marine Rebuild (CM Integrations)",
-      summary:
-        "Full rebuild of coremarine.co.uk, a marine services site delivered through CM Integrations: clearing legacy issues and shipping a two-store marketplace, an owner/engineer service portal, and online booking.",
-      tech: ["WordPress", "WooCommerce", "PHP", "ClickUp", "Elementor Migration"],
-      repoUrl: "",
-      liveUrl: "",
-      image: "assets/img/core-marine.png",
-      status: "In Progress / Staging",
-      highlights: [
-        "Cleared legacy issues: dead links, duplicate nav, placeholder copy",
-        "Shipped a two-store marketplace: a resale marketplace (\"Davy Jones Locker\") and a live-stock store (\"Harbour Supply\")",
-        "Built an owner/engineer service portal, online booking, a service-coverage map, and maintenance-plan pages, with a redesigned header/hero",
-        "Migrating the site off Elementor onto a custom PHP WordPress theme for a lighter, more maintainable build",
-        "Currently on staging at devsite.coremarine.co.uk, pending client go-live"
       ]
     }
   ],

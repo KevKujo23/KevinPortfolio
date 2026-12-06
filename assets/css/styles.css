@@ -1,5 +1,5 @@
-/* Kevin Lapuz portfolio — Neuform-derived redesign
-   Tailwind (CDN) handles almost everything via utility classes in index.html.
+/* Kevin Lapuz portfolio, Neuform-derived redesign
+   Tailwind (compiled to assets/css/tailwind.css) handles almost everything via utility classes in index.html.
    This file only covers what Tailwind utilities can't express cleanly:
    scroll behavior, the accordion/tilt/glow mechanics, focus states, and
    prefers-reduced-motion overrides. */
@@ -27,7 +27,7 @@ button:focus-visible {
 }
 [data-glow]:hover,
 [data-glow]:focus-visible {
-  box-shadow: 0 8px 32px -6px rgba(43, 80, 246, 0.55);
+  box-shadow: 0 10px 24px -12px rgba(11, 11, 12, 0.35);
 }
 
 /* Project card tilt (data-tilt), transform applied via JS on mousemove */
@@ -35,7 +35,7 @@ button:focus-visible {
   transition: transform 0.25s ease, box-shadow 0.4s ease;
 }
 [data-tilt]:hover {
-  box-shadow: 0 30px 60px -30px rgba(20, 40, 120, 0.35);
+  box-shadow: 0 30px 60px -30px rgba(11, 11, 12, 0.18);
 }
 
 /* "Open case" accordion detail panel */
