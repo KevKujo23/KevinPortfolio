@@ -2,19 +2,19 @@ window.PORTFOLIO_CONTENT = {
   name: "Kevin Lawrenze Lapuz",
   title: "Full Stack Developer",
   tagline:
-    "Full stack developer building WordPress, WooCommerce, and Next.js systems for clients in the UK, US, and Philippines — from custom PHP themes and licensing platforms to Postgres and Supabase rebuilds. Available for freelance and contract work.",
+    "Full stack developer building WordPress, WooCommerce, and Next.js systems for clients in the UK, US, and Philippines, from custom PHP plugins and licensing platforms to Postgres and Supabase rebuilds.",
   typedRoles: [
     "Astro and WordPress Development",
     "SEO and Performance",
     "Cloudflare and ServerAvatar Deployment",
-    "Client-Focused Web Development",
+    "Client and Team Web Development",
     "Workflow and Billing Systems",
     "API Integrations"
   ],
   location: "Philippines",
-  focus: "Leading the Core Marine WordPress/WooCommerce rebuild and architecting the Your City Insurance move from WordPress to Next.js on Postgres and Supabase.",
-  availabilityPill: "Freelance / Contract",
-  availabilityNote: "Available for freelance and contract web development work, from single builds to ongoing client systems.",
+  focus: "Building for CM Integrations in the UK (WooCommerce licensing, the Core Marine rebuild) and architecting the Your City Insurance move from WordPress to Next.js on Postgres and Supabase.",
+  availabilityPill: "Internship / Freelance",
+  availabilityNote: "Open to a January to May 2027 internship, and to freelance and contract web work.",
   email: "kevuchiha23@gmail.com",
   profileImage: "assets/img/profile-placeholder.png",
   links: {
@@ -26,7 +26,7 @@ window.PORTFOLIO_CONTENT = {
   about: [
     "I am a web developer who has been building client websites, API-connected workflows, and business-focused web tools since 2021. I work across frontend and backend tasks, with a focus on shipping practical solutions that are usable and reliable.",
     "Most of my work is in WordPress/PHP and Java-based systems. I enjoy building workflow features such as logging, billing, reporting, and lead-generation flows, and I pay close attention to UI quality so the product is both functional and easy to use.",
-    "Right now I am leading client rebuilds for UK and US businesses — a two-store WooCommerce marketplace for Core Marine and a WordPress-to-Next.js migration for Your City Insurance."
+    "Right now I am building for CM Integrations in the UK, from a WooCommerce licensing platform to the Core Marine rebuild, and working on a WordPress-to-Next.js migration for Your City Insurance in the US."
   ],
   skills: [
     "Astro",
@@ -37,6 +37,7 @@ window.PORTFOLIO_CONTENT = {
     "TypeScript",
     "Next.js",
     "Supabase",
+    "AWS",
     "Vercel",
     "GA4",
     "Meta Pixel",
@@ -74,36 +75,36 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       label: "Workflow, Integrations & Delivery",
-      items: ["SEO", "GA4", "Meta Pixel", "Cloudflare", "ServerAvatar", "Vercel", "RBAC", "Reporting", "API Integrations", "Aryeo API", "Square", "Git", "GitHub", "AWS", "Figma"]
+      items: ["SEO", "GA4", "Meta Pixel", "Cloudflare", "ServerAvatar", "Vercel", "RBAC", "Reporting", "API Integrations", "Aryeo API", "Square", "Git", "GitHub", "AWS (Lambda, EC2, Lightsail)", "Figma"]
     }
   ],
   projects: [
     {
       name: "Philippine Gammaknife Appointment Record System",
       summary:
-        "Capstone web application built for a Philippine medical clinic to manage patient appointment records and communications. A React + Java Spring Boot system deployed on AWS, giving clinic staff a system of record and patients a portal for scheduling and follow-up.",
+        "Capstone web application, currently in development, for a Philippine medical clinic to manage patient appointment records and communications. A React and Java Spring Boot system on AWS, giving clinic staff a system of record and patients a portal for scheduling and follow-up.",
       tech: ["React", "Java", "Spring Boot", "PostgreSQL", "AWS", "Facebook API", "POP3", "REST APIs"],
       repoUrl: "",
       liveUrl: "",
       image: "assets/img/capstone.png",
-      status: "Finished / Defended",
+      status: "In Progress / Capstone",
       highlights: [
-        "A full-stack appointment record system the clinic uses to track scheduling, patient history, and follow-up workflows.",
-        "Architected a React frontend with a Java Spring Boot backend on PostgreSQL, deployed end-to-end on AWS for production use.",
-        "Integrated the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
+        "A full-stack appointment record system for tracking scheduling, patient history, and follow-up workflows.",
+        "Architecting a React frontend with a Java Spring Boot backend on PostgreSQL, deployed on AWS.",
+        "Integrating the Facebook API for patient messaging and POP3 for inbound email handling, so appointment communications flow into one system."
       ]
     },
     {
       name: "Law Office Logging and Billing System",
       summary:
-        "Internal web platform for admins, lawyers, and staff at Delloro Saulog Law Offices to log activities, track work and contracts, and manage billing records — built to improve transparency and revenue visibility for the firm.",
+        "Internal web platform for admins, lawyers, and staff at Delloro Saulog Law Offices to log activities, track work and contracts, and manage billing records, built to improve transparency and revenue visibility for the firm.",
       tech: ["React", "Java", "Spring Boot", "Maven", "Supabase", "JavaScript", "HTML", "CSS"],
       repoUrl: "",
       liveUrl: "",
       image: "assets/img/law-office-billing.png",
       status: "Finished / Deployed",
       highlights: [
-        "Built the system solo end-to-end — billing, reporting, activity logging, contract tracking, and role-based access control (RBAC).",
+        "Built the system solo end-to-end: billing, reporting, activity logging, contract tracking, and role-based access control (RBAC).",
         "Designed a React frontend with a Java Spring Boot backend (built with Maven) on top of Supabase, with workflows around accountability for admin, lawyer, and staff operations.",
         "Activity and billing tracking reduced missed billing entries and gave admins clearer visibility into costs and revenue."
       ]
@@ -111,7 +112,7 @@ window.PORTFOLIO_CONTENT = {
     {
       name: "Satisfaction Meter",
       summary:
-        "Cloud-deployed satisfaction meter that reads a user's facial emotion in real time and triggers a personalized response — capturing the face, classifying the emotion via AWS Rekognition, then emailing the user a tailored product package through SES.",
+        "Cloud-deployed satisfaction meter that reads a user's facial emotion in real time and triggers a personalized response. It captures the face, classifies the emotion via AWS Rekognition, then emails the user a tailored product package through SES.",
       tech: ["React", "AWS Rekognition", "AWS Lambda", "AWS SES", "AWS Management Console"],
       repoUrl: "",
       liveUrl: "https://satisfactionmeter.live/",
@@ -141,7 +142,7 @@ window.PORTFOLIO_CONTENT = {
     {
       name: "Real Estate Media Ordering and Documentation Platform",
       summary:
-        "In-progress platform for real estate photography and documentation orders, helping agents, admins, and clients manage requests, order details, and sales-support workflows.",
+        "Platform for real estate photography and documentation orders, helping agents, admins, and clients manage requests, order details, and sales-support workflows.",
       tech: ["WordPress", "PHP", "JavaScript", "HTML", "CSS", "SQL", "Aryeo API", "Square"],
       repoUrl: "",
       liveUrl: "https://showcaselistingsmedia.com/",
@@ -154,24 +155,24 @@ window.PORTFOLIO_CONTENT = {
       ]
     },
     {
-      name: "CM Integrations UK",
+      name: "CM Integrations Licensing Platform",
       summary:
-        "WordPress-based website for a UK company selling software licenses, built to present products clearly, capture inquiries, and support license sales through a tailored commerce flow rather than a generic e-commerce setup.",
-      tech: ["WordPress", "PHP", "MySQL", "HTML", "CSS", "Custom Plugins"],
+        "Custom WooCommerce software-licensing platform for CM Integrations, a UK software reseller: a licence fulfilment engine with serial numbers, per-reseller pricing, and transactional email.",
+      tech: ["WordPress", "WooCommerce", "PHP", "MySQL", "Custom Plugins"],
       repoUrl: "",
       liveUrl: "https://cmintegrations.co.uk/",
       image: "assets/img/cmintegrations.png",
-      status: "In Progress",
+      status: "Live / Ongoing",
       highlights: [
-        "Built on WordPress with custom PHP plugins to handle license-related product flows that off-the-shelf themes and plugins couldn't fully support.",
-        "Designed product, inquiry, and presentation pages tailored to a B2B software-licensing audience.",
-        "Backed by MySQL with HTML/CSS customization to keep the site lightweight and consistent with the company's branding."
+        "Designed and shipped a licence fulfilment engine and serial-number system as custom WooCommerce plugins.",
+        "Built a reseller role with per-reseller pricing, an admin dashboard, and transactional email.",
+        "Deployed to production via git/SSH across 7 tagged releases."
       ]
     },
     {
       name: "Your City Insurance",
       summary:
-        "Architecting a Postgres/Supabase schema and Storyblok CMS migration for a US insurance brokerage's WordPress-to-Next.js rebuild — bilingual (EN/ES) routing, lead-capture pipeline, and GrowthBook A/B test scaffolding.",
+        "Architecting a Postgres/Supabase schema and Storyblok CMS migration for a US insurance brokerage's WordPress-to-Next.js rebuild: bilingual (EN/ES) routing, lead-capture pipeline, and GrowthBook A/B test scaffolding.",
       tech: ["Next.js", "Supabase/Postgres", "Storyblok", "GrowthBook"],
       repoUrl: "",
       liveUrl: "",
@@ -184,33 +185,33 @@ window.PORTFOLIO_CONTENT = {
       ]
     },
     {
-      name: "Crewtrips",
+      name: "Crewtrips (CM Integrations)",
       summary:
-        "Custom classic-PHP WordPress theme and booking-info site for a UK boat-charter startup (Solent 40 motor yacht, Cowes) — custom post types, a 100+ field page-meta framework, and a REST-based forms backend.",
+        "Custom classic-PHP WordPress theme and booking-info site for a UK boat-charter startup (Solent 40 motor yacht, Cowes), with custom post types, a 100+ field page-meta framework, and a REST-based forms backend.",
       tech: ["WordPress", "PHP", "Web3Forms", "Cloudflare Turnstile"],
       repoUrl: "",
       liveUrl: "https://crewtrips.com",
       image: "assets/img/crewtrips.png",
       status: "In Progress / Pre-Launch",
       highlights: [
-        "Working as Freelance Web Developer since 2026, hand-building a classic-PHP WordPress theme (no page builder) for a Cowes-based Solent 40 motor yacht charter.",
+        "Built through CM Integrations in 2026, hand-building a classic-PHP WordPress theme (no page builder) for a Cowes-based Solent 40 motor yacht charter.",
         "Built custom post types and a 100+ field page-meta framework so the client can edit charter and booking content without touching templates.",
         "Wired a REST-based forms backend through Web3Forms with Cloudflare Turnstile for spam protection. The site is still behind a pre-launch auth wall, so the link is not publicly browsable yet."
       ]
     },
     {
-      name: "Ecovia Systems",
+      name: "Ecovia Systems (CM Integrations)",
       summary:
-        "Full Next.js 16 rebuild and rebrand of a UK marine pollution-response equipment manufacturer — a cookie-based, SSR-safe dual-audience (Land/Marine) mode system with a 'fail-open' splash, and a token-based multi-brand theming system.",
+        "Full Next.js 16 rebuild and rebrand of a UK marine pollution-response equipment manufacturer, with a cookie-based, SSR-safe dual-audience (Land/Marine) mode system with a 'fail-open' splash, and a token-based multi-brand theming system.",
       tech: ["Next.js 16", "TypeScript", "Vercel"],
       repoUrl: "",
       liveUrl: "https://esystems-site.vercel.app",
       image: "assets/img/ecovia-placeholder.png",
       status: "Feature-Complete MVP / In Progress",
       highlights: [
-        "Serving as Product Owner and Technical Director on the 2026 rebuild and rebrand, owning both the product direction and the technical architecture.",
+        "Delivered through CM Integrations, serving as Product Owner and Technical Director on the 2026 rebuild and rebrand, owning both the product direction and the technical architecture.",
         "Built a cookie-based, SSR-safe dual-audience (Land/Marine) mode system with a 'fail-open' splash so visitors are never blocked if mode selection fails.",
-        "Designed a token-based multi-brand theming system. The live link is a working preview build — production is planned to port into the client's existing WordPress hosting."
+        "Designed a token-based multi-brand theming system. The live link is a working preview build. Production is planned to port into the client's existing WordPress hosting."
       ]
     },
     {
@@ -228,16 +229,16 @@ window.PORTFOLIO_CONTENT = {
       ]
     },
     {
-      name: "SDGs in ASEAN — Virtual Cultural Exchange Exhibit",
+      name: "SDGs in ASEAN: Virtual Cultural Exchange Exhibit",
       summary:
         "A comparative field-research exhibit examining SDG 12 (Responsible Consumption & Production) across five traditional Filipino public markets, framed around the Philippines' 2026 ASEAN Chairship. Sole developer on a 2-person APS111 group project at UA&P.",
       tech: ["React", "TypeScript", "Vite", "Tailwind CSS v4", "shadcn/ui", "Framer Motion", "Recharts", "Vercel"],
       repoUrl: "https://github.com/KevKujo23/seas-finals",
       liveUrl: "https://seas-finals.vercel.app",
       image: "",
-      status: "Completed — Academic Capstone Project",
+      status: "Completed / Academic Project",
       highlights: [
-        "Five market profile pages — Bangkerohan (Davao), Magra Commercial Center (Cavite), Subic Public Market (Zambales), Tagaytay City Market, and Farmers Market Cubao (QC) — each with a field-documentation writeup, photo gallery, and SDG 12 breakdown rated HIGH/MEDIUM/LOW",
+        "Five market profile pages covering Bangkerohan (Davao), Magra Commercial Center (Cavite), Subic Public Market (Zambales), Tagaytay City Market, and Farmers Market Cubao (QC). Each has a field-documentation writeup, photo gallery, and SDG 12 breakdown rated HIGH/MEDIUM/LOW",
         "Analysis page comparing all five markets on packaging, waste management, local sourcing, reusable practices, governance, and SDG 12 score, with four synthesized cross-market findings",
         "Collaborators page profiling the four field researchers who documented Davao, Cavite, Subic, and Tagaytay, with bios and embedded voice intros for three of them",
         "Personally documented the fifth market (Cubao, QC) as the home-market baseline, in addition to building the entire site solo",
@@ -245,16 +246,16 @@ window.PORTFOLIO_CONTENT = {
       ]
     },
     {
-      name: "Core Marine — Full-Stack Developer (Rebuild Lead)",
+      name: "Core Marine Rebuild (CM Integrations)",
       summary:
-        "Full rebuild of coremarine.co.uk, a marine services site and sister project to CM Integrations — clearing legacy issues and shipping a two-store marketplace, an owner/engineer service portal, and online booking.",
+        "Full rebuild of coremarine.co.uk, a marine services site delivered through CM Integrations: clearing legacy issues and shipping a two-store marketplace, an owner/engineer service portal, and online booking.",
       tech: ["WordPress", "WooCommerce", "PHP", "ClickUp", "Elementor Migration"],
       repoUrl: "",
       liveUrl: "",
       image: "assets/img/core-marine.png",
       status: "In Progress / Staging",
       highlights: [
-        "Cleared legacy issues — dead links, duplicate nav, placeholder copy",
+        "Cleared legacy issues: dead links, duplicate nav, placeholder copy",
         "Shipped a two-store marketplace: a resale marketplace (\"Davy Jones Locker\") and a live-stock store (\"Harbour Supply\")",
         "Built an owner/engineer service portal, online booking, a service-coverage map, and maintenance-plan pages, with a redesigned header/hero",
         "Migrating the site off Elementor onto a custom PHP WordPress theme for a lighter, more maintainable build",
@@ -264,23 +265,13 @@ window.PORTFOLIO_CONTENT = {
   ],
   experience: [
     {
-      company: "Core Marine",
-      role: "Full-Stack Developer (Rebuild Lead) - Remote (UK)",
-      period: "2026 - Present",
-      highlights: [
-        "Leading a full WordPress/WooCommerce rebuild of coremarine.co.uk, the sister site to CM Integrations.",
-        "Shipping a two-store marketplace, an owner/engineer service portal, and online booking.",
-        "Migrating the site off Elementor onto a custom PHP theme."
-      ]
-    },
-    {
       company: "CM Integrations",
-      role: "WordPress Developer - Remote (UK)",
+      role: "Full-Stack Developer - Remote (UK)",
       period: "May 2026 - Present",
       highlights: [
-        "Designed and shipped a custom WooCommerce software-licensing platform with a licence fulfilment engine and serial-number system.",
-        "Built a reseller role with per-reseller pricing, an admin dashboard, and transactional email.",
-        "Deployed to production via git/SSH across 7 tagged releases."
+        "Designed and shipped a custom WooCommerce software-licensing platform with a licence fulfilment engine, serial numbers, per-reseller pricing, and transactional email, deployed via git/SSH across 7 tagged releases.",
+        "Leading the Core Marine WordPress/WooCommerce rebuild: a two-store marketplace, an owner/engineer service portal, online booking, and a move off Elementor onto a custom PHP theme.",
+        "Built the Crewtrips charter site as a custom PHP theme, and the Ecovia Systems Next.js rebuild and rebrand."
       ]
     },
     {
@@ -290,15 +281,6 @@ window.PORTFOLIO_CONTENT = {
       highlights: [
         "Architecting a Postgres/Supabase schema and Storyblok CMS migration for a WordPress-to-Next.js rebuild.",
         "Building bilingual (EN/ES) routing, a lead-capture pipeline, and A/B test scaffolding."
-      ]
-    },
-    {
-      company: "Crewtrips",
-      role: "WordPress Developer - Remote (UK)",
-      period: "2026 - Present",
-      highlights: [
-        "Built a custom PHP theme and booking-info site for a boat-charter startup.",
-        "Implemented custom post types, an editable page-meta framework, and a REST-based forms backend."
       ]
     },
     {
@@ -313,7 +295,7 @@ window.PORTFOLIO_CONTENT = {
     {
       company: "Showcase Listings Media",
       role: "Web Developer - Remote",
-      period: "February - April 2026 (ongoing retainer)",
+      period: "February - July 2026",
       highlights: [
         "Built a real estate media showcase platform end to end, covering photo/video delivery with subscription workflows.",
         "Scaled the site to 3,000-4,000 daily views generating 10-12 client inquiries per day."
